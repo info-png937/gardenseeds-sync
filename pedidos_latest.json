@@ -4,108 +4,28 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-02T04:10:15.689544",
+  "timestamp": "2026-12-03T04:09:58.014249",
   "pedidos": [
     {
-      "id": "152026019559",
-      "numero": "15 2026/019559",
-      "fecha": "01/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019559",
-      "fecha_formatted": "2026-12-01",
+      "id": "152026019629",
+      "numero": "15 2026/019629",
+      "fecha": "02/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019629",
+      "fecha_formatted": "2026-12-02",
       "productos": [
         {
-          "referencia": "19151",
-          "denominacion": "Pro Core 4.53 Kg. Caja Athena",
-          "cantidad": 1
-        }
-      ],
-      "origen": "ayer"
-    },
-    {
-      "id": "152026019558",
-      "numero": "15 2026/019558",
-      "fecha": "01/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019558",
-      "fecha_formatted": "2026-12-01",
-      "productos": [
-        {
-          "referencia": "BI1L",
-          "denominacion": "Bud Ignitor  1 lt. Advanced Nutrients",
-          "cantidad": 2
-        }
-      ],
-      "origen": "ayer"
-    },
-    {
-      "id": "152026019557",
-      "numero": "15 2026/019557",
-      "fecha": "01/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019557",
-      "fecha_formatted": "2026-12-01",
-      "productos": [
-        {
-          "referencia": "4096",
-          "denominacion": "True Organics Iguana Juice Bloom OIM  1 lt. Advanced Nutrients",
+          "referencia": "BH50",
+          "denominacion": "Bactohemp  50 gr. Agrobacterias",
           "cantidad": 2
         },
         {
-          "referencia": "18226",
-          "denominacion": "Tightvac Bote Hermetico  0.06 lt.",
-          "cantidad": 1
-        },
-        {
-          "referencia": "5217",
-          "denominacion": "Spider Plant 15 ml. Agrobacterias",
-          "cantidad": 1
-        },
-        {
-          "referencia": "23553",
-          "denominacion": "Termohigrometro Analogico Eko",
-          "cantidad": 3
-        },
-        {
-          "referencia": "17921",
-          "denominacion": "The Neutralizer 100 ml Kit",
-          "cantidad": 1
-        },
-        {
-          "referencia": "8302",
-          "denominacion": "Auto Zkittlez OG  1 u. fem. Barney's",
-          "cantidad": 2
-        },
-        {
-          "referencia": "30534",
-          "denominacion": "Papel Raw  Classic  King Size  Slim 50 librillos",
-          "cantidad": 1
-        },
-        {
-          "referencia": "19133",
-          "denominacion": "Fade 3,78 lt. Athena",
-          "cantidad": 1
-        },
-        {
-          "referencia": "24523",
-          "denominacion": "Purple Haze Auto  1 u. fem. FastBuds Seeds",
-          "cantidad": 2
-        },
-        {
-          "referencia": "9006",
-          "denominacion": "Camuflaje Lata Abrefacil Tapa Plastico Presion",
-          "cantidad": 1
-        },
-        {
-          "referencia": "23478",
-          "denominacion": "Incienso Himalayan Healing Antiestrés 20 Sticks",
+          "referencia": "16040",
+          "denominacion": "Maceta Cuadrada Negra 13 x 13 x 14.5 cm. 2.2 lt. -  56 ud.",
           "cantidad": 1
         },
         {
           "referencia": "1670",
           "denominacion": "Grow Kit Mexicana",
-          "cantidad": 3
-        },
-        {
-          "referencia": "24314",
-          "denominacion": "Grow Kit MC Kennaii",
           "cantidad": 2
         },
         {
@@ -114,79 +34,94 @@
           "cantidad": 2
         },
         {
-          "referencia": "11917",
-          "denominacion": "Zkittlez   3 + 1 u. fem. Advanced Seeds",
+          "referencia": "BH15",
+          "denominacion": "Bactohemp  10 gr. Agrobacterias",
+          "cantidad": 2
+        },
+        {
+          "referencia": "23553",
+          "denominacion": "Termohigrometro Analogico Eko",
+          "cantidad": 2
+        },
+        {
+          "referencia": "2214",
+          "denominacion": "Potenciometro Dimmer Cornwall Electronics",
           "cantidad": 1
         },
         {
-          "referencia": "18378",
-          "denominacion": "Grow Kit Blue Meannie",
+          "referencia": "5217",
+          "denominacion": "Spider Plant 15 ml. Agrobacterias",
+          "cantidad": 3
+        }
+      ],
+      "origen": "ayer"
+    },
+    {
+      "id": "152026019628",
+      "numero": "15 2026/019628",
+      "fecha": "02/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019628",
+      "fecha_formatted": "2026-12-02",
+      "productos": [
+        {
+          "referencia": "19038",
+          "denominacion": "Apricot Auto  3 u. fem. FastBuds Seeds",
           "cantidad": 1
         },
         {
-          "referencia": "34090H",
-          "denominacion": "Cartucho Tip Vapeador Recambio 1 ml. Black",
+          "referencia": "23889",
+          "denominacion": "Apple Fritter  3 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "20540",
+          "denominacion": "Korenji 3 u. fem. Ripper Seeds",
           "cantidad": 1
         }
       ],
       "origen": "ayer"
     },
     {
-      "id": "152026019556",
-      "numero": "15 2026/019556",
-      "fecha": "01/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019556",
-      "fecha_formatted": "2026-12-01",
+      "id": "152026019612",
+      "numero": "15 2026/019612",
+      "fecha": "02/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019612",
+      "fecha_formatted": "2026-12-02",
       "productos": [
         {
-          "referencia": "30724",
-          "denominacion": "Filtros Raw  Tips Black 18x60 mm. 50 ud.",
+          "referencia": "17932",
+          "denominacion": "The Neutralizer Cartucho Repuesto 100 ml",
           "cantidad": 1
         },
         {
-          "referencia": "5380",
-          "denominacion": "Blue Pyramid 5 u. Fem. Pyramid Seeds",
-          "cantidad": 1
-        }
-      ],
-      "origen": "ayer"
-    },
-    {
-      "id": "152026019534",
-      "numero": "15 2026/019534",
-      "fecha": "01/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019534",
-      "fecha_formatted": "2026-12-01",
-      "productos": [
+          "referencia": "6587",
+          "denominacion": "Polinizador Secret Box 150 Velocidad Regulable",
+          "cantidad": 2
+        },
         {
-          "referencia": "10778",
-          "denominacion": "Watermelon Zkittlez  3 u. fem. Pyramid Seeds",
+          "referencia": "1941",
+          "denominacion": "Arjan Strawberry Haze 10 u. fem. Green House",
           "cantidad": 1
         },
         {
-          "referencia": "14428",
-          "denominacion": "Purple Punch   3 u. fem. 00 Seeds",
-          "cantidad": 5
-        },
-        {
-          "referencia": "30534",
-          "denominacion": "Papel Raw  Classic  King Size  Slim 50 librillos",
-          "cantidad": 4
-        },
-        {
-          "referencia": "TL1",
-          "denominacion": "Tarantula Liquid  1 lt. Advanced Nutrients",
-          "cantidad": 4
-        },
-        {
-          "referencia": "INGR",
-          "denominacion": "Insta Green 1 lt. Grotek",
+          "referencia": "CC1T",
+          "denominacion": "Ekisan Cola de Caballo 1 lt. Trabe",
           "cantidad": 1
         },
         {
-          "referencia": "34090H",
-          "denominacion": "Cartucho Tip Vapeador Recambio 1 ml. Black",
-          "cantidad": 10
+          "referencia": "25560",
+          "denominacion": "Rainbows  2 u. fem BSF Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "FSB60",
+          "denominacion": "Final Solution   60 ml. BAC",
+          "cantidad": 2
+        },
+        {
+          "referencia": "25624",
+          "denominacion": "Gorilla Glue #4 -  2 u. fem BSF Seeds",
+          "cantidad": 2
         },
         {
           "referencia": "APL",
@@ -198,7 +133,7 @@
     }
   ],
   "stats": {
-    "total_pedidos": 5,
-    "total_productos": 28
+    "total_pedidos": 3,
+    "total_productos": 19
   }
 }
