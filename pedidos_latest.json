@@ -4,29 +4,49 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-03T04:09:58.014249",
+  "timestamp": "2026-12-04T05:29:53.505806",
   "pedidos": [
     {
-      "id": "152026019629",
-      "numero": "15 2026/019629",
-      "fecha": "02/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019629",
-      "fecha_formatted": "2026-12-02",
+      "id": "152026019693",
+      "numero": "15 2026/019693",
+      "fecha": "03/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019693",
+      "fecha_formatted": "2026-12-03",
       "productos": [
         {
-          "referencia": "BH50",
-          "denominacion": "Bactohemp  50 gr. Agrobacterias",
-          "cantidad": 2
-        },
-        {
-          "referencia": "16040",
-          "denominacion": "Maceta Cuadrada Negra 13 x 13 x 14.5 cm. 2.2 lt. -  56 ud.",
+          "referencia": "4096",
+          "denominacion": "True Organics Iguana Juice Bloom OIM  1 lt. Advanced Nutrients",
           "cantidad": 1
         },
         {
-          "referencia": "1670",
-          "denominacion": "Grow Kit Mexicana",
-          "cantidad": 2
+          "referencia": "G1AN",
+          "denominacion": "pH Perfect  Grow  1 lt. Advanced Nutrients",
+          "cantidad": 3
+        },
+        {
+          "referencia": "INGR",
+          "denominacion": "Insta Green 1 lt. Grotek",
+          "cantidad": 1
+        },
+        {
+          "referencia": "11906",
+          "denominacion": "Gelato #33 Fast   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "5417",
+          "denominacion": "Auto New York City  3 u. fem. Pyramid Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "19229",
+          "denominacion": "Biscotti  1 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "21052",
+          "denominacion": "Guava Auto  1 u. fem. FastBuds Seeds",
+          "cantidad": 1
         },
         {
           "referencia": "18400",
@@ -34,93 +54,88 @@
           "cantidad": 2
         },
         {
-          "referencia": "BH15",
-          "denominacion": "Bactohemp  10 gr. Agrobacterias",
-          "cantidad": 2
-        },
-        {
-          "referencia": "23553",
-          "denominacion": "Termohigrometro Analogico Eko",
-          "cantidad": 2
-        },
-        {
-          "referencia": "2214",
-          "denominacion": "Potenciometro Dimmer Cornwall Electronics",
+          "referencia": "7003",
+          "denominacion": "Blunts Juicy Hemp Wraps Blue Arandano ES 25x2 ud.",
           "cantidad": 1
         },
         {
-          "referencia": "5217",
-          "denominacion": "Spider Plant 15 ml. Agrobacterias",
-          "cantidad": 3
-        }
-      ],
-      "origen": "ayer"
-    },
-    {
-      "id": "152026019628",
-      "numero": "15 2026/019628",
-      "fecha": "02/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019628",
-      "fecha_formatted": "2026-12-02",
-      "productos": [
-        {
-          "referencia": "19038",
-          "denominacion": "Apricot Auto  3 u. fem. FastBuds Seeds",
+          "referencia": "7004",
+          "denominacion": "Blunts Juicy Hemp Wraps Manic Mango ES 25x2 ud.",
           "cantidad": 1
         },
         {
-          "referencia": "23889",
-          "denominacion": "Apple Fritter  3 u. fem. Barney's",
+          "referencia": "11917",
+          "denominacion": "Zkittlez   3 + 1 u. fem. Advanced Seeds",
           "cantidad": 1
         },
         {
-          "referencia": "20540",
-          "denominacion": "Korenji 3 u. fem. Ripper Seeds",
+          "referencia": "14787",
+          "denominacion": "Grow Kit Moby Dick",
           "cantidad": 1
         }
       ],
       "origen": "ayer"
     },
     {
-      "id": "152026019612",
-      "numero": "15 2026/019612",
-      "fecha": "02/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019612",
-      "fecha_formatted": "2026-12-02",
+      "id": "152026019692",
+      "numero": "15 2026/019692",
+      "fecha": "03/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019692",
+      "fecha_formatted": "2026-12-03",
       "productos": [
         {
-          "referencia": "17932",
-          "denominacion": "The Neutralizer Cartucho Repuesto 100 ml",
+          "referencia": "24230",
+          "denominacion": "Piranha Liquid 10 lt. Advanced Nutrients",
           "cantidad": 1
         },
         {
-          "referencia": "6587",
-          "denominacion": "Polinizador Secret Box 150 Velocidad Regulable",
-          "cantidad": 2
-        },
-        {
-          "referencia": "1941",
-          "denominacion": "Arjan Strawberry Haze 10 u. fem. Green House",
+          "referencia": "24229",
+          "denominacion": "Tarantula Liquid 10 lt. Advanced Nutrients",
           "cantidad": 1
         },
         {
-          "referencia": "CC1T",
-          "denominacion": "Ekisan Cola de Caballo 1 lt. Trabe",
+          "referencia": "25848",
+          "denominacion": "Rhino Skin 20 lt. Advanced Nutrients",
           "cantidad": 1
         },
         {
-          "referencia": "25560",
-          "denominacion": "Rainbows  2 u. fem BSF Seeds",
+          "referencia": "SZ20",
+          "denominacion": "Sensizym 20 lt. Advanced Nutrients",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14598",
+          "denominacion": "Bud Ignitor 10 lt. Advanced Nutrients",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    },
+    {
+      "id": "152026019678",
+      "numero": "15 2026/019678",
+      "fecha": "03/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019678",
+      "fecha_formatted": "2026-12-03",
+      "productos": [
+        {
+          "referencia": "9757",
+          "denominacion": "Auto BCN Critical XXL fem.  5 u. Seedstockers",
+          "cantidad": 4
+        },
+        {
+          "referencia": "10989B",
+          "denominacion": "pH Perfect Connoisseur Bloom  B 5 lt. Advanced Nutrients",
           "cantidad": 2
         },
         {
-          "referencia": "FSB60",
-          "denominacion": "Final Solution   60 ml. BAC",
-          "cantidad": 2
+          "referencia": "B52A",
+          "denominacion": "B 52 -  1 lt. Advanced Nutrients",
+          "cantidad": 5
         },
         {
-          "referencia": "25624",
-          "denominacion": "Gorilla Glue #4 -  2 u. fem BSF Seeds",
+          "referencia": "10989",
+          "denominacion": "pH Perfect Connoisseur Bloom  A 5 lt. Advanced Nutrients",
           "cantidad": 2
         },
         {
@@ -134,6 +149,6 @@
   ],
   "stats": {
     "total_pedidos": 3,
-    "total_productos": 19
+    "total_productos": 22
   }
 }
