@@ -4,7 +4,7 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-04T22:07:54.924296",
+  "timestamp": "2026-12-05T03:46:18.499272",
   "pedidos": [
     {
       "id": "152026019729",
@@ -94,7 +94,7 @@
           "cantidad": 3
         }
       ],
-      "origen": "hoy"
+      "origen": "ayer"
     },
     {
       "id": "152026019728",
@@ -139,181 +139,11 @@
           "cantidad": 3
         }
       ],
-      "origen": "hoy"
-    },
-    {
-      "id": "152026019693",
-      "numero": "15 2026/019693",
-      "fecha": "03/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019693",
-      "fecha_formatted": "2026-12-03",
-      "productos": [
-        {
-          "referencia": "4096",
-          "denominacion": "True Organics Iguana Juice Bloom OIM  1 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "G1AN",
-          "denominacion": "pH Perfect  Grow  1 lt. Advanced Nutrients",
-          "cantidad": 3
-        },
-        {
-          "referencia": "INGR",
-          "denominacion": "Insta Green 1 lt. Grotek",
-          "cantidad": 1
-        },
-        {
-          "referencia": "11906",
-          "denominacion": "Gelato #33 Fast   1 u. fem. Advanced Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "5417",
-          "denominacion": "Auto New York City  3 u. fem. Pyramid Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "19229",
-          "denominacion": "Biscotti  1 u. fem. Barney's",
-          "cantidad": 1
-        },
-        {
-          "referencia": "21052",
-          "denominacion": "Guava Auto  1 u. fem. FastBuds Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "18400",
-          "denominacion": "Grow Kit Golden Teacher",
-          "cantidad": 2
-        },
-        {
-          "referencia": "7003",
-          "denominacion": "Blunts Juicy Hemp Wraps Blue Arandano ES 25x2 ud.",
-          "cantidad": 1
-        },
-        {
-          "referencia": "7004",
-          "denominacion": "Blunts Juicy Hemp Wraps Manic Mango ES 25x2 ud.",
-          "cantidad": 1
-        },
-        {
-          "referencia": "11917",
-          "denominacion": "Zkittlez   3 + 1 u. fem. Advanced Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "14787",
-          "denominacion": "Grow Kit Moby Dick",
-          "cantidad": 1
-        },
-        {
-          "referencia": "24230",
-          "denominacion": "Piranha Liquid 10 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "24229",
-          "denominacion": "Tarantula Liquid 10 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "25848",
-          "denominacion": "Rhino Skin 20 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "SZ20",
-          "denominacion": "Sensizym 20 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "14598",
-          "denominacion": "Bud Ignitor 10 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "NCX",
-          "denominacion": "Agencia de paquetería NACEX",
-          "cantidad": 1
-        }
-      ],
-      "origen": "ayer"
-    },
-    {
-      "id": "152026019692",
-      "numero": "15 2026/019692",
-      "fecha": "03/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019692",
-      "fecha_formatted": "2026-12-03",
-      "productos": [
-        {
-          "referencia": "24230",
-          "denominacion": "Piranha Liquid 10 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "24229",
-          "denominacion": "Tarantula Liquid 10 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "25848",
-          "denominacion": "Rhino Skin 20 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "SZ20",
-          "denominacion": "Sensizym 20 lt. Advanced Nutrients",
-          "cantidad": 1
-        },
-        {
-          "referencia": "14598",
-          "denominacion": "Bud Ignitor 10 lt. Advanced Nutrients",
-          "cantidad": 1
-        }
-      ],
-      "origen": "ayer"
-    },
-    {
-      "id": "152026019678",
-      "numero": "15 2026/019678",
-      "fecha": "03/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019678",
-      "fecha_formatted": "2026-12-03",
-      "productos": [
-        {
-          "referencia": "9757",
-          "denominacion": "Auto BCN Critical XXL fem.  5 u. Seedstockers",
-          "cantidad": 4
-        },
-        {
-          "referencia": "10989B",
-          "denominacion": "pH Perfect Connoisseur Bloom  B 5 lt. Advanced Nutrients",
-          "cantidad": 2
-        },
-        {
-          "referencia": "B52A",
-          "denominacion": "B 52 -  1 lt. Advanced Nutrients",
-          "cantidad": 5
-        },
-        {
-          "referencia": "10989",
-          "denominacion": "pH Perfect Connoisseur Bloom  A 5 lt. Advanced Nutrients",
-          "cantidad": 2
-        },
-        {
-          "referencia": "APL",
-          "denominacion": "AMPLIACION",
-          "cantidad": 1
-        }
-      ],
       "origen": "ayer"
     }
   ],
   "stats": {
-    "total_pedidos": 5,
-    "total_productos": 51
+    "total_pedidos": 2,
+    "total_productos": 23
   }
 }
