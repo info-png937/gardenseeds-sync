@@ -4,7 +4,7 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-09T23:14:28.713824",
+  "timestamp": "2026-12-10T11:29:03.963893",
   "pedidos": [
     {
       "id": "152026019909",
@@ -13,6 +13,16 @@
       "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019909",
       "fecha_formatted": "2026-12-09",
       "productos": [
+        {
+          "referencia": "34074",
+          "denominacion": "Vaporizador Fenix Mini Herbs Wax & Oil",
+          "cantidad": 1
+        },
+        {
+          "referencia": "30317A",
+          "denominacion": "Grinder Polinizador Metal Gift Box Deadpool 53 mm.",
+          "cantidad": 3
+        },
         {
           "referencia": "1336",
           "denominacion": "Bio Grow  1 lt. Bio Bizz",
@@ -132,29 +142,14 @@
           "referencia": "24309",
           "denominacion": "Grow Kit Leucistic",
           "cantidad": 1
-        }
-      ],
-      "origen": "hoy"
-    },
-    {
-      "id": "152026019908",
-      "numero": "15 2026/019908",
-      "fecha": "09/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019908",
-      "fecha_formatted": "2026-12-09",
-      "productos": [
-        {
-          "referencia": "34074",
-          "denominacion": "Vaporizador Fenix Mini Herbs Wax & Oil",
-          "cantidad": 1
         },
         {
-          "referencia": "30317A",
-          "denominacion": "Grinder Polinizador Metal Gift Box Deadpool 53 mm.",
-          "cantidad": 3
+          "referencia": "NCX",
+          "denominacion": "Agencia de paquetería NACEX",
+          "cantidad": 1
         }
       ],
-      "origen": "hoy"
+      "origen": "ayer"
     },
     {
       "id": "152026019898",
@@ -209,11 +204,11 @@
           "cantidad": 1
         }
       ],
-      "origen": "hoy"
+      "origen": "ayer"
     }
   ],
   "stats": {
-    "total_pedidos": 3,
-    "total_productos": 35
+    "total_pedidos": 2,
+    "total_productos": 36
   }
 }
