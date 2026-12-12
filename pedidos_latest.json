@@ -4,7 +4,7 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-11T21:48:08.308111",
+  "timestamp": "2026-12-12T11:45:58.957524",
   "pedidos": [
     {
       "id": "152026020036",
@@ -24,116 +24,11 @@
           "cantidad": 1
         }
       ],
-      "origen": "hoy"
-    },
-    {
-      "id": "152026020003",
-      "numero": "15 2026/020003",
-      "fecha": "10/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020003",
-      "fecha_formatted": "2026-12-10",
-      "productos": [
-        {
-          "referencia": "11917",
-          "denominacion": "Zkittlez   3 + 1 u. fem. Advanced Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "14531",
-          "denominacion": "Llimonet Haze CBD 3 u. fem. Elite Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "15360",
-          "denominacion": "Radical Juice  3 u. fem. Ripper Seeds",
-          "cantidad": 2
-        },
-        {
-          "referencia": "14518",
-          "denominacion": "Banana Joint 3 u. fem. Elite Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "14453",
-          "denominacion": "Amnesia Fast   1 u. fem. Advanced Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "19516",
-          "denominacion": "Ventilador Pinza RAM Oscilante 18 cm. 20 w",
-          "cantidad": 1
-        },
-        {
-          "referencia": "21661",
-          "denominacion": "Integra Boost Humidity  55%  67 gr.",
-          "cantidad": 6
-        },
-        {
-          "referencia": "21757",
-          "denominacion": "Lemon Z  1 u. fem. Dutch Passion",
-          "cantidad": 1
-        },
-        {
-          "referencia": "3784",
-          "denominacion": "Extractor PK  125 mm. 360 m3 PK 125-L",
-          "cantidad": 1
-        },
-        {
-          "referencia": "AG1",
-          "denominacion": "Amnesia Gold  1 u. blister x  12 u. fem. Pyramid Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "FP250",
-          "denominacion": "Flawless Finish   250 ml. Advanced Nutrients",
-          "cantidad": 6
-        },
-        {
-          "referencia": "NCX",
-          "denominacion": "Agencia de paquetería NACEX",
-          "cantidad": 1
-        }
-      ],
-      "origen": "ayer"
-    },
-    {
-      "id": "152026019981",
-      "numero": "15 2026/019981",
-      "fecha": "10/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026019981",
-      "fecha_formatted": "2026-12-10",
-      "productos": [
-        {
-          "referencia": "11860",
-          "denominacion": "Plant of Life Balsamo Cannatiger  Cbd 3 % 15 ml.",
-          "cantidad": 1
-        },
-        {
-          "referencia": "13014",
-          "denominacion": "Auto Gorilla Glue  1 u. fem. Barney's",
-          "cantidad": 1
-        },
-        {
-          "referencia": "14803",
-          "denominacion": "CBD Oil Plant of Life 30 % - 10 ml.",
-          "cantidad": 2
-        },
-        {
-          "referencia": "6143",
-          "denominacion": "Critical Kush  1 u. fem. Barney's",
-          "cantidad": 1
-        },
-        {
-          "referencia": "APL",
-          "denominacion": "AMPLIACION",
-          "cantidad": 1
-        }
-      ],
       "origen": "ayer"
     }
   ],
   "stats": {
-    "total_pedidos": 3,
-    "total_productos": 19
+    "total_pedidos": 1,
+    "total_productos": 2
   }
 }

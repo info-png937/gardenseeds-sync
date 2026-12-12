@@ -1,0 +1,34 @@
+{
+  "success": true,
+  "fechas": [
+    "hoy",
+    "ayer"
+  ],
+  "timestamp": "2026-12-12T11:45:58.957524",
+  "pedidos": [
+    {
+      "id": "152026020036",
+      "numero": "15 2026/020036",
+      "fecha": "11/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020036",
+      "fecha_formatted": "2026-12-11",
+      "productos": [
+        {
+          "referencia": "10806",
+          "denominacion": "Critical Orange Punch  1 u. fem. Dutch Passion",
+          "cantidad": 4
+        },
+        {
+          "referencia": "APL",
+          "denominacion": "AMPLIACION",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    }
+  ],
+  "stats": {
+    "total_pedidos": 1,
+    "total_productos": 2
+  }
+}
