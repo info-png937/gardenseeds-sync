@@ -4,10 +4,216 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-14T08:42:27.316411",
-  "pedidos": [],
+  "timestamp": "2026-12-15T06:22:01.053426",
+  "pedidos": [
+    {
+      "id": "152026020158",
+      "numero": "15 2026/020158",
+      "fecha": "14/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020158",
+      "fecha_formatted": "2026-12-14",
+      "productos": [
+        {
+          "referencia": "18400",
+          "denominacion": "Grow Kit Golden Teacher",
+          "cantidad": 1
+        },
+        {
+          "referencia": "BH15",
+          "denominacion": "Bactohemp  10 gr. Agrobacterias",
+          "cantidad": 1
+        },
+        {
+          "referencia": "7186",
+          "denominacion": "CBD Oil Plant of Life 10 % - 30 ml.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "11916",
+          "denominacion": "Zkittlez   1 u. fem. Advanced Seeds",
+          "cantidad": 4
+        },
+        {
+          "referencia": "QO1",
+          "denominacion": "Auto Quick One  1 u. fem. Royal Queen",
+          "cantidad": 4
+        },
+        {
+          "referencia": "11458",
+          "denominacion": "Dos Si Dos 33  1 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14531",
+          "denominacion": "Llimonet Haze CBD 3 u. fem. Elite Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "RME5",
+          "denominacion": "Royal Medic  5 u.  fem. Royal Queen",
+          "cantidad": 1
+        },
+        {
+          "referencia": "9390",
+          "denominacion": "Auto Gelato #33 -   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "24311",
+          "denominacion": "Grow Kit Penis Envy Hybrid",
+          "cantidad": 1
+        },
+        {
+          "referencia": "13534",
+          "denominacion": "Watermelon Zkittlez  1 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "19254",
+          "denominacion": "Ice Cream Cake  1 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "15797",
+          "denominacion": "Banana Purple Punch Auto  1 u. fem. FastBuds Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14417",
+          "denominacion": "Blueberry Fast   5 u. fem. 00 Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "21783",
+          "denominacion": "Auto Oreoz  5 u. fem. 00 Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "15811A",
+          "denominacion": "CBD Oil Plant of Life 15% Cbd & 15% Ultra Spectrum Cbg 10 ml.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "24827",
+          "denominacion": "Auto Tropicana Cherry   3 + 1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "34083C",
+          "denominacion": "Vaporizador X-vape X-max V4 Pro Black",
+          "cantidad": 1
+        },
+        {
+          "referencia": "3785",
+          "denominacion": "Extractor PK  150 mm. 760 m3  PK 150-L",
+          "cantidad": 1
+        },
+        {
+          "referencia": "24314",
+          "denominacion": "Grow Kit MC Kennaii",
+          "cantidad": 1
+        },
+        {
+          "referencia": "24313",
+          "denominacion": "Grow Kit B+",
+          "cantidad": 1
+        },
+        {
+          "referencia": "20828",
+          "denominacion": "Papaya Zoap F1 Fast Version 3+1 u. fem. Sweet Seeds",
+          "cantidad": 3
+        },
+        {
+          "referencia": "15615",
+          "denominacion": "Moby Dick  3 ud Silent Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "SMF10",
+          "denominacion": "Coleccion Sweet Mix  10 u. fem. Sweet Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "18356",
+          "denominacion": "Auto Mimosa   5 u. fem. 00 Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "15469",
+          "denominacion": "Auto Strawberry Banana   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "21795",
+          "denominacion": "Auto Gelato Mint  5 u. fem. 00 Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "26318",
+          "denominacion": "Mix Pack Auto 10 u. fem. FastBuds Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "5290",
+          "denominacion": "Calefactor de Invernadero 1,20 m.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "21209",
+          "denominacion": "Carbobloom Powder   20 gr. Cannotecnia",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    },
+    {
+      "id": "152026020103",
+      "numero": "15 2026/020103",
+      "fecha": "14/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020103",
+      "fecha_formatted": "2026-12-14",
+      "productos": [
+        {
+          "referencia": "11460",
+          "denominacion": "Dos Si Dos 33  5 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14184",
+          "denominacion": "Strawberry Banana Auto  1 u. fem. FastBuds Seeds",
+          "cantidad": 4
+        },
+        {
+          "referencia": "20828",
+          "denominacion": "Papaya Zoap F1 Fast Version 3+1 u. fem. Sweet Seeds",
+          "cantidad": 6
+        },
+        {
+          "referencia": "1254",
+          "denominacion": "Ruderalis Skunk 10 u. reg. Sensi Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "AEO250",
+          "denominacion": "Ancient Earth Organic  500 ml. Advanced Nutrients",
+          "cantidad": 1
+        },
+        {
+          "referencia": "SMF10",
+          "denominacion": "Coleccion Sweet Mix  10 u. fem. Sweet Seeds",
+          "cantidad": 3
+        },
+        {
+          "referencia": "2632",
+          "denominacion": "Portes",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    }
+  ],
   "stats": {
-    "total_pedidos": 0,
-    "total_productos": 0
+    "total_pedidos": 2,
+    "total_productos": 37
   }
 }
