@@ -4,148 +4,63 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-15T06:22:01.053426",
+  "timestamp": "2026-12-16T14:05:25.343209",
   "pedidos": [
     {
-      "id": "152026020158",
-      "numero": "15 2026/020158",
-      "fecha": "14/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020158",
-      "fecha_formatted": "2026-12-14",
+      "id": "152026020235",
+      "numero": "15 2026/020235",
+      "fecha": "15/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020235",
+      "fecha_formatted": "2026-12-15",
       "productos": [
-        {
-          "referencia": "18400",
-          "denominacion": "Grow Kit Golden Teacher",
-          "cantidad": 1
-        },
-        {
-          "referencia": "BH15",
-          "denominacion": "Bactohemp  10 gr. Agrobacterias",
-          "cantidad": 1
-        },
-        {
-          "referencia": "7186",
-          "denominacion": "CBD Oil Plant of Life 10 % - 30 ml.",
-          "cantidad": 1
-        },
-        {
-          "referencia": "11916",
-          "denominacion": "Zkittlez   1 u. fem. Advanced Seeds",
-          "cantidad": 4
-        },
-        {
-          "referencia": "QO1",
-          "denominacion": "Auto Quick One  1 u. fem. Royal Queen",
-          "cantidad": 4
-        },
-        {
-          "referencia": "11458",
-          "denominacion": "Dos Si Dos 33  1 u. fem. Barney's",
-          "cantidad": 1
-        },
-        {
-          "referencia": "14531",
-          "denominacion": "Llimonet Haze CBD 3 u. fem. Elite Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "RME5",
-          "denominacion": "Royal Medic  5 u.  fem. Royal Queen",
-          "cantidad": 1
-        },
-        {
-          "referencia": "9390",
-          "denominacion": "Auto Gelato #33 -   1 u. fem. Advanced Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "24311",
-          "denominacion": "Grow Kit Penis Envy Hybrid",
-          "cantidad": 1
-        },
-        {
-          "referencia": "13534",
-          "denominacion": "Watermelon Zkittlez  1 u. fem. Barney's",
-          "cantidad": 1
-        },
-        {
-          "referencia": "19254",
-          "denominacion": "Ice Cream Cake  1 u. fem. Barney's",
-          "cantidad": 1
-        },
-        {
-          "referencia": "15797",
-          "denominacion": "Banana Purple Punch Auto  1 u. fem. FastBuds Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "14417",
-          "denominacion": "Blueberry Fast   5 u. fem. 00 Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "21783",
-          "denominacion": "Auto Oreoz  5 u. fem. 00 Seeds",
-          "cantidad": 2
-        },
-        {
-          "referencia": "15811A",
-          "denominacion": "CBD Oil Plant of Life 15% Cbd & 15% Ultra Spectrum Cbg 10 ml.",
-          "cantidad": 1
-        },
-        {
-          "referencia": "24827",
-          "denominacion": "Auto Tropicana Cherry   3 + 1 u. fem. Advanced Seeds",
-          "cantidad": 1
-        },
-        {
-          "referencia": "34083C",
-          "denominacion": "Vaporizador X-vape X-max V4 Pro Black",
-          "cantidad": 1
-        },
-        {
-          "referencia": "3785",
-          "denominacion": "Extractor PK  150 mm. 760 m3  PK 150-L",
-          "cantidad": 1
-        },
         {
           "referencia": "24314",
           "denominacion": "Grow Kit MC Kennaii",
           "cantidad": 1
         },
         {
-          "referencia": "24313",
-          "denominacion": "Grow Kit B+",
+          "referencia": "18400",
+          "denominacion": "Grow Kit Golden Teacher",
           "cantidad": 1
         },
         {
-          "referencia": "20828",
-          "denominacion": "Papaya Zoap F1 Fast Version 3+1 u. fem. Sweet Seeds",
-          "cantidad": 3
+          "referencia": "BBL10",
+          "denominacion": "Bactobloom  10 gr. Agrobacterias",
+          "cantidad": 2
         },
         {
-          "referencia": "15615",
-          "denominacion": "Moby Dick  3 ud Silent Seeds",
+          "referencia": "BH50",
+          "denominacion": "Bactohemp  50 gr. Agrobacterias",
           "cantidad": 1
         },
         {
-          "referencia": "SMF10",
-          "denominacion": "Coleccion Sweet Mix  10 u. fem. Sweet Seeds",
+          "referencia": "4096",
+          "denominacion": "True Organics Iguana Juice Bloom OIM  1 lt. Advanced Nutrients",
           "cantidad": 1
         },
         {
-          "referencia": "18356",
-          "denominacion": "Auto Mimosa   5 u. fem. 00 Seeds",
+          "referencia": "21992",
+          "denominacion": "Hammerhead  1 lt. Advanced Nutrients",
           "cantidad": 1
         },
         {
-          "referencia": "15469",
-          "denominacion": "Auto Strawberry Banana   1 u. fem. Advanced Seeds",
+          "referencia": "PNK1",
+          "denominacion": "Pineapple Kush  1 u. fem. Royal Queen",
           "cantidad": 1
         },
         {
-          "referencia": "21795",
-          "denominacion": "Auto Gelato Mint  5 u. fem. 00 Seeds",
+          "referencia": "14474",
+          "denominacion": "Slurricane   3 + 1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "4832",
+          "denominacion": "SFV OG Kush 6 u. fem. The Cali Connection",
+          "cantidad": 1
+        },
+        {
+          "referencia": "30608",
+          "denominacion": "Papel Raw Black Organic Rolls 12 ud.",
           "cantidad": 1
         },
         {
@@ -154,54 +69,69 @@
           "cantidad": 1
         },
         {
-          "referencia": "5290",
-          "denominacion": "Calefactor de Invernadero 1,20 m.",
+          "referencia": "19516",
+          "denominacion": "Ventilador Pinza RAM Oscilante 18 cm. 20 w",
           "cantidad": 1
         },
         {
-          "referencia": "21209",
-          "denominacion": "Carbobloom Powder   20 gr. Cannotecnia",
-          "cantidad": 1
-        }
-      ],
-      "origen": "ayer"
-    },
-    {
-      "id": "152026020103",
-      "numero": "15 2026/020103",
-      "fecha": "14/12/2026",
-      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020103",
-      "fecha_formatted": "2026-12-14",
-      "productos": [
-        {
-          "referencia": "11460",
-          "denominacion": "Dos Si Dos 33  5 u. fem. Barney's",
+          "referencia": "23396",
+          "denominacion": "Camuflaje Botella Stainless Steel",
           "cantidad": 1
         },
         {
-          "referencia": "14184",
-          "denominacion": "Strawberry Banana Auto  1 u. fem. FastBuds Seeds",
-          "cantidad": 4
+          "referencia": "16044",
+          "denominacion": "Plato Cuadrado 26x26 cm Easy Garden para Maceta 11 lt. y 20 lt.  38 ud.",
+          "cantidad": 1
         },
         {
-          "referencia": "20828",
-          "denominacion": "Papaya Zoap F1 Fast Version 3+1 u. fem. Sweet Seeds",
-          "cantidad": 6
+          "referencia": "16040",
+          "denominacion": "Maceta Cuadrada Negra 13 x 13 x 14.5 cm. 2.2 lt. -  56 ud.",
+          "cantidad": 1
         },
         {
-          "referencia": "1254",
-          "denominacion": "Ruderalis Skunk 10 u. reg. Sensi Seeds",
+          "referencia": "15594",
+          "denominacion": "Gorilla Girl  25 u. fem. Granel Profesionales Sweet Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "11906",
+          "denominacion": "Gelato #33 Fast   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "34083C",
+          "denominacion": "Vaporizador X-vape X-max V4 Pro Black",
+          "cantidad": 1
+        },
+        {
+          "referencia": "26747",
+          "denominacion": "Papaya Triploid   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "WLH10",
+          "denominacion": "White Lemon 10 u. fem. Strain Hunters",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14458",
+          "denominacion": "Cherry Pie   1 u. fem. Advanced Seeds",
           "cantidad": 2
         },
         {
-          "referencia": "AEO250",
-          "denominacion": "Ancient Earth Organic  500 ml. Advanced Nutrients",
+          "referencia": "14474",
+          "denominacion": "Slurricane   3 + 1 u. fem. Advanced Seeds",
           "cantidad": 1
         },
         {
-          "referencia": "SMF10",
-          "denominacion": "Coleccion Sweet Mix  10 u. fem. Sweet Seeds",
-          "cantidad": 3
+          "referencia": "9569",
+          "denominacion": "Auto Fast Eddy CBD  1 u. fem. Royal Queen",
+          "cantidad": 2
+        },
+        {
+          "referencia": "15594",
+          "denominacion": "Gorilla Girl  25 u. fem. Granel Profesionales Sweet Seeds",
+          "cantidad": 1
         },
         {
           "referencia": "2632",
@@ -210,10 +140,105 @@
         }
       ],
       "origen": "ayer"
+    },
+    {
+      "id": "152026020234",
+      "numero": "15 2026/020234",
+      "fecha": "15/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020234",
+      "fecha_formatted": "2026-12-15",
+      "productos": [
+        {
+          "referencia": "WLH10",
+          "denominacion": "White Lemon 10 u. fem. Strain Hunters",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14458",
+          "denominacion": "Cherry Pie   1 u. fem. Advanced Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "14474",
+          "denominacion": "Slurricane   3 + 1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "9569",
+          "denominacion": "Auto Fast Eddy CBD  1 u. fem. Royal Queen",
+          "cantidad": 2
+        },
+        {
+          "referencia": "15594",
+          "denominacion": "Gorilla Girl  25 u. fem. Granel Profesionales Sweet Seeds",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    },
+    {
+      "id": "152026020219",
+      "numero": "15 2026/020219",
+      "fecha": "15/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020219",
+      "fecha_formatted": "2026-12-15",
+      "productos": [
+        {
+          "referencia": "3992",
+          "denominacion": "Jock Horror  5 u. fem. The Sativa SeedBank",
+          "cantidad": 1
+        },
+        {
+          "referencia": "1254",
+          "denominacion": "Ruderalis Skunk 10 u. reg. Sensi Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "20828",
+          "denominacion": "Papaya Zoap F1 Fast Version 3+1 u. fem. Sweet Seeds",
+          "cantidad": 4
+        },
+        {
+          "referencia": "15469",
+          "denominacion": "Auto Strawberry Banana   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "15610",
+          "denominacion": "Critical + 2.0 -  5 ud Silent Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "9391",
+          "denominacion": "Auto Gelato #33 -   3 + 1 u. fem. Advanced Seeds",
+          "cantidad": 4
+        },
+        {
+          "referencia": "23396",
+          "denominacion": "Camuflaje Botella Stainless Steel",
+          "cantidad": 2
+        },
+        {
+          "referencia": "21996",
+          "denominacion": "Organic Tea BigMike  1 lt. Advanced Nutrients",
+          "cantidad": 2
+        },
+        {
+          "referencia": "24988",
+          "denominacion": "Auto Dream Queen 3 u. fem Humboldt Seeds Company",
+          "cantidad": 1
+        },
+        {
+          "referencia": "APL",
+          "denominacion": "AMPLIACION",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
     }
   ],
   "stats": {
-    "total_pedidos": 2,
-    "total_productos": 37
+    "total_pedidos": 3,
+    "total_productos": 40
   }
 }
