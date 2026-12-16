@@ -4,8 +4,123 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-16T14:05:25.343209",
+  "timestamp": "2026-12-16T22:21:35.079985",
   "pedidos": [
+    {
+      "id": "152026020305",
+      "numero": "15 2026/020305",
+      "fecha": "16/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020305",
+      "fecha_formatted": "2026-12-16",
+      "productos": [
+        {
+          "referencia": "BBL10",
+          "denominacion": "Bactobloom  10 gr. Agrobacterias",
+          "cantidad": 1
+        },
+        {
+          "referencia": "11917",
+          "denominacion": "Zkittlez   3 + 1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "9390",
+          "denominacion": "Auto Gelato #33 -   1 u. fem. Advanced Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "SKXL1",
+          "denominacion": "Skunk XL  1 u. fem. Royal Queen",
+          "cantidad": 1
+        },
+        {
+          "referencia": "17418",
+          "denominacion": "Vapeador Vaporesso Xros Mini Kit Blue 1.000 mah.",
+          "cantidad": 2
+        },
+        {
+          "referencia": "26748",
+          "denominacion": "Papaya Triploid   3 + 1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "34083C",
+          "denominacion": "Vaporizador X-vape X-max V4 Pro Black",
+          "cantidad": 1
+        },
+        {
+          "referencia": "24313",
+          "denominacion": "Grow Kit B+",
+          "cantidad": 1
+        },
+        {
+          "referencia": "24308",
+          "denominacion": "Grow Kit Golden Teacher Albino",
+          "cantidad": 1
+        },
+        {
+          "referencia": "15469",
+          "denominacion": "Auto Strawberry Banana   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "11906",
+          "denominacion": "Gelato #33 Fast   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "G1AN",
+          "denominacion": "pH Perfect  Grow  1 lt. Advanced Nutrients",
+          "cantidad": 2
+        }
+      ],
+      "origen": "hoy"
+    },
+    {
+      "id": "152026020304",
+      "numero": "15 2026/020304",
+      "fecha": "16/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020304",
+      "fecha_formatted": "2026-12-16",
+      "productos": [
+        {
+          "referencia": "19122",
+          "denominacion": "Bloom B 0.94 lt. Athena",
+          "cantidad": 2
+        }
+      ],
+      "origen": "hoy"
+    },
+    {
+      "id": "152026020291",
+      "numero": "15 2026/020291",
+      "fecha": "16/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020291",
+      "fecha_formatted": "2026-12-16",
+      "productos": [
+        {
+          "referencia": "9391",
+          "denominacion": "Auto Gelato #33 -   3 + 1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "15610",
+          "denominacion": "Critical + 2.0 -  5 ud Silent Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "16044",
+          "denominacion": "Plato Cuadrado 26x26 cm Easy Garden para Maceta 11 lt. y 20 lt.  38 ud.",
+          "cantidad": 5
+        },
+        {
+          "referencia": "APL",
+          "denominacion": "AMPLIACION",
+          "cantidad": 1
+        }
+      ],
+      "origen": "hoy"
+    },
     {
       "id": "152026020235",
       "numero": "15 2026/020235",
@@ -238,7 +353,7 @@
     }
   ],
   "stats": {
-    "total_pedidos": 3,
-    "total_productos": 40
+    "total_pedidos": 6,
+    "total_productos": 57
   }
 }
