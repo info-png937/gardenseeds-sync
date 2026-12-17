@@ -4,7 +4,7 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-17T02:43:08.313852",
+  "timestamp": "2026-12-17T09:27:35.208630",
   "pedidos": [
     {
       "id": "152026020305",
@@ -72,6 +72,16 @@
           "referencia": "G1AN",
           "denominacion": "pH Perfect  Grow  1 lt. Advanced Nutrients",
           "cantidad": 2
+        },
+        {
+          "referencia": "19122",
+          "denominacion": "Bloom B 0.94 lt. Athena",
+          "cantidad": 2
+        },
+        {
+          "referencia": "2632",
+          "denominacion": "Portes",
+          "cantidad": 1
         }
       ],
       "origen": "ayer"
@@ -124,6 +134,6 @@
   ],
   "stats": {
     "total_pedidos": 3,
-    "total_productos": 17
+    "total_productos": 19
   }
 }
