@@ -4,8 +4,23 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-18T11:01:11.021519",
+  "timestamp": "2026-12-18T16:53:43.341168",
   "pedidos": [
+    {
+      "id": "152026020425",
+      "numero": "15 2026/020425",
+      "fecha": "18/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020425",
+      "fecha_formatted": "2026-12-18",
+      "productos": [
+        {
+          "referencia": "16806",
+          "denominacion": "Vapeador Vaporesso Xros Mini Kit Black 1.000 mah.",
+          "cantidad": 2
+        }
+      ],
+      "origen": "hoy"
+    },
     {
       "id": "152026020384",
       "numero": "15 2026/020384",
@@ -143,7 +158,7 @@
     }
   ],
   "stats": {
-    "total_pedidos": 2,
-    "total_productos": 23
+    "total_pedidos": 3,
+    "total_productos": 24
   }
 }
