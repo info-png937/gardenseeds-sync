@@ -4,8 +4,88 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-19T11:43:23.253751",
+  "timestamp": "2026-12-19T16:47:11.758651",
   "pedidos": [
+    {
+      "id": "152026020447",
+      "numero": "15 2026/020447",
+      "fecha": "19/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020447",
+      "fecha_formatted": "2026-12-19",
+      "productos": [
+        {
+          "referencia": "24314",
+          "denominacion": "Grow Kit MC Kennaii",
+          "cantidad": 3
+        },
+        {
+          "referencia": "4099",
+          "denominacion": "Flawless Finish  1 lt. Advanced Nutrients",
+          "cantidad": 1
+        },
+        {
+          "referencia": "3966",
+          "denominacion": "Jamaican Dream 3+1 u. fem. Eva Seeds",
+          "cantidad": 3
+        },
+        {
+          "referencia": "25486",
+          "denominacion": "Mandarin Cookies   5 u. fem. 00 Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "17418",
+          "denominacion": "Vapeador Vaporesso Xros Mini Kit Blue 1.000 mah.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "16806",
+          "denominacion": "Vapeador Vaporesso Xros Mini Kit Black 1.000 mah.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "4104",
+          "denominacion": "Limpieza Electrodo Milwaukee Sobre 20 ml.",
+          "cantidad": 5
+        },
+        {
+          "referencia": "15615",
+          "denominacion": "Moby Dick  3 ud Silent Seeds",
+          "cantidad": 1
+        }
+      ],
+      "origen": "hoy"
+    },
+    {
+      "id": "152026020446",
+      "numero": "15 2026/020446",
+      "fecha": "19/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020446",
+      "fecha_formatted": "2026-12-19",
+      "productos": [
+        {
+          "referencia": "15615",
+          "denominacion": "Moby Dick  3 ud Silent Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "6314",
+          "denominacion": "Hindu Kush  3 u. fem. Sensi Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "25486",
+          "denominacion": "Mandarin Cookies   5 u. fem. 00 Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "4099",
+          "denominacion": "Flawless Finish  1 lt. Advanced Nutrients",
+          "cantidad": 2
+        }
+      ],
+      "origen": "hoy"
+    },
     {
       "id": "152026020425",
       "numero": "15 2026/020425",
@@ -128,7 +208,7 @@
     }
   ],
   "stats": {
-    "total_pedidos": 2,
-    "total_productos": 20
+    "total_pedidos": 4,
+    "total_productos": 32
   }
 }
