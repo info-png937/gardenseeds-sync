@@ -1,0 +1,134 @@
+{
+  "success": true,
+  "fechas": [
+    "hoy",
+    "ayer"
+  ],
+  "timestamp": "2026-12-19T05:39:01.304010",
+  "pedidos": [
+    {
+      "id": "152026020425",
+      "numero": "15 2026/020425",
+      "fecha": "18/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020425",
+      "fecha_formatted": "2026-12-18",
+      "productos": [
+        {
+          "referencia": "16806",
+          "denominacion": "Vapeador Vaporesso Xros Mini Kit Black 1.000 mah.",
+          "cantidad": 2
+        }
+      ],
+      "origen": "ayer"
+    },
+    {
+      "id": "152026020384",
+      "numero": "15 2026/020384",
+      "fecha": "18/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020384",
+      "fecha_formatted": "2026-12-18",
+      "productos": [
+        {
+          "referencia": "5290",
+          "denominacion": "Calefactor de Invernadero 1,20 m.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14073",
+          "denominacion": "Bomba Agua Water Master  3.500 lt/h.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "8155",
+          "denominacion": "Bolsa Rosin Press 11x5 cm. Pack 10 u. 120 micras",
+          "cantidad": 2
+        },
+        {
+          "referencia": "24314",
+          "denominacion": "Grow Kit MC Kennaii",
+          "cantidad": 1
+        },
+        {
+          "referencia": "BBL10",
+          "denominacion": "Bactobloom  10 gr. Agrobacterias",
+          "cantidad": 3
+        },
+        {
+          "referencia": "19552",
+          "denominacion": "Grow Kit Thai",
+          "cantidad": 1
+        },
+        {
+          "referencia": "4099",
+          "denominacion": "Flawless Finish  1 lt. Advanced Nutrients",
+          "cantidad": 2
+        },
+        {
+          "referencia": "18226",
+          "denominacion": "Tightvac Bote Hermetico  0.06 lt.",
+          "cantidad": 3
+        },
+        {
+          "referencia": "11906",
+          "denominacion": "Gelato #33 Fast   1 u. fem. Advanced Seeds",
+          "cantidad": 5
+        },
+        {
+          "referencia": "19128",
+          "denominacion": "Cleanse 0.94 lt. Athena",
+          "cantidad": 1
+        },
+        {
+          "referencia": "24281",
+          "denominacion": "Cherry Poppers  3 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "16040",
+          "denominacion": "Maceta Cuadrada Negra 13 x 13 x 14.5 cm. 2.2 lt. -  56 ud.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "SMF10",
+          "denominacion": "Coleccion Sweet Mix  10 u. fem. Sweet Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "18748",
+          "denominacion": "Auto Orange Apricot Glue XL   3+1 u. fem. Sweet Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "24310",
+          "denominacion": "Grow Kit Panaeolus Cyanescens",
+          "cantidad": 1
+        },
+        {
+          "referencia": "17366",
+          "denominacion": "Great White Micorrizas 1 Kg. Granular",
+          "cantidad": 1
+        },
+        {
+          "referencia": "18257",
+          "denominacion": "Kleaner Test de Saliva Spray 100 ml.",
+          "cantidad": 2
+        },
+        {
+          "referencia": "APL",
+          "denominacion": "AMPLIACION",
+          "cantidad": 1
+        },
+        {
+          "referencia": "ECOD",
+          "denominacion": "Tasa Eco Raee RD 208/2005 (0.45€)",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    }
+  ],
+  "stats": {
+    "total_pedidos": 2,
+    "total_productos": 20
+  }
+}
