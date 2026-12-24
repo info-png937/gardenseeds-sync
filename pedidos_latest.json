@@ -4,8 +4,28 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-24T01:46:52.708170",
+  "timestamp": "2026-12-24T16:14:08.258398",
   "pedidos": [
+    {
+      "id": "152026020671",
+      "numero": "15 2026/020671",
+      "fecha": "24/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020671",
+      "fecha_formatted": "2026-12-24",
+      "productos": [
+        {
+          "referencia": "25640",
+          "denominacion": "White Gorilla  2 u. fem BSF Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "APL",
+          "denominacion": "AMPLIACION",
+          "cantidad": 1
+        }
+      ],
+      "origen": "hoy"
+    },
     {
       "id": "152026020669",
       "numero": "15 2026/020669",
@@ -16,6 +36,46 @@
         {
           "referencia": "CKB10",
           "denominacion": "Critical Kush 10 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "30704K",
+          "denominacion": "Filtros Acti Tube  Konic 6 mm. 50 ud.",
+          "cantidad": 10
+        },
+        {
+          "referencia": "20528",
+          "denominacion": "Manguera Shisha Red 1.5 m.",
+          "cantidad": 2
+        },
+        {
+          "referencia": "5934",
+          "denominacion": "Gipsy Haze 3+1 u. fem. Eva Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "16801",
+          "denominacion": "Goma Junta Manguera Shisha S & M",
+          "cantidad": 1
+        },
+        {
+          "referencia": "34443",
+          "denominacion": "Shisha Al Malik Tanger Silver 55 cm.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14802",
+          "denominacion": "CBD Oil Plant of Life 30 % -  5 ml.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "CKB10",
+          "denominacion": "Critical Kush 10 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "2632",
+          "denominacion": "Portes",
           "cantidad": 1
         }
       ],
@@ -68,7 +128,7 @@
     }
   ],
   "stats": {
-    "total_pedidos": 2,
-    "total_productos": 8
+    "total_pedidos": 3,
+    "total_productos": 18
   }
 }
