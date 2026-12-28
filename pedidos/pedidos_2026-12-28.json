@@ -4,8 +4,48 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-28T09:32:45.557507",
+  "timestamp": "2026-12-28T20:41:17.668409",
   "pedidos": [
+    {
+      "id": "152026020777",
+      "numero": "15 2026/020777",
+      "fecha": "28/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020777",
+      "fecha_formatted": "2026-12-28",
+      "productos": [
+        {
+          "referencia": "23113",
+          "denominacion": "The Wolf 6 u. fem Cookies Seed Bank",
+          "cantidad": 1
+        },
+        {
+          "referencia": "9755",
+          "denominacion": "Auto BCN Critical XXL fem.  1 u. Seedstockers",
+          "cantidad": 10
+        },
+        {
+          "referencia": "YG5F",
+          "denominacion": "Y Griega  5 u. fem. Medical seeds",
+          "cantidad": 4
+        },
+        {
+          "referencia": "23548",
+          "denominacion": "Medidor Ph/Fertilidad 2 in 1 Suelo Easy Garden",
+          "cantidad": 3
+        },
+        {
+          "referencia": "14274",
+          "denominacion": "Mimosa x Orange Punch  1 u. fem. Barney's",
+          "cantidad": 5
+        },
+        {
+          "referencia": "APL",
+          "denominacion": "AMPLIACION",
+          "cantidad": 1
+        }
+      ],
+      "origen": "hoy"
+    },
     {
       "id": "152026020703",
       "numero": "15 2026/020703",
@@ -233,7 +273,7 @@
     }
   ],
   "stats": {
-    "total_pedidos": 2,
-    "total_productos": 41
+    "total_pedidos": 3,
+    "total_productos": 47
   }
 }
