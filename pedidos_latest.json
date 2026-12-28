@@ -4,7 +4,7 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-28T01:31:37.413001",
+  "timestamp": "2026-12-28T09:32:45.557507",
   "pedidos": [
     {
       "id": "152026020703",
@@ -182,6 +182,26 @@
           "referencia": "34083C",
           "denominacion": "Vaporizador X-vape X-max V4 Pro Black",
           "cantidad": 1
+        },
+        {
+          "referencia": "19133",
+          "denominacion": "Fade 3,78 lt. Athena",
+          "cantidad": 2
+        },
+        {
+          "referencia": "6130",
+          "denominacion": "Carbon Activo 8 Kg. 16 lt. Can-Filter",
+          "cantidad": 1
+        },
+        {
+          "referencia": "25640",
+          "denominacion": "White Gorilla  2 u. fem BSF Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "2632",
+          "denominacion": "Portes",
+          "cantidad": 1
         }
       ],
       "origen": "ayer"
@@ -214,6 +234,6 @@
   ],
   "stats": {
     "total_pedidos": 2,
-    "total_productos": 37
+    "total_productos": 41
   }
 }
