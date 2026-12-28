@@ -4,7 +4,7 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-27T21:18:37.445995",
+  "timestamp": "2026-12-28T01:31:37.413001",
   "pedidos": [
     {
       "id": "152026020703",
@@ -184,7 +184,7 @@
           "cantidad": 1
         }
       ],
-      "origen": "hoy"
+      "origen": "ayer"
     },
     {
       "id": "152026020702",
@@ -209,7 +209,7 @@
           "cantidad": 1
         }
       ],
-      "origen": "hoy"
+      "origen": "ayer"
     }
   ],
   "stats": {
