@@ -1,0 +1,209 @@
+{
+  "success": true,
+  "fechas": [
+    "hoy",
+    "ayer"
+  ],
+  "timestamp": "2026-12-31T02:57:39.690075",
+  "pedidos": [
+    {
+      "id": "152026020921",
+      "numero": "15 2026/020921",
+      "fecha": "30/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020921",
+      "fecha_formatted": "2026-12-30",
+      "productos": [
+        {
+          "referencia": "11458",
+          "denominacion": "Dos Si Dos 33  1 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "14027",
+          "denominacion": "Purple Punch OG   5+2 u. fem. Sweet Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "19148",
+          "denominacion": "Pro Bloom 4.53 Kg. Caja Athena",
+          "cantidad": 1
+        },
+        {
+          "referencia": "13534",
+          "denominacion": "Watermelon Zkittlez  1 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "18863",
+          "denominacion": "Forbidden Fruit Cake   1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "19516",
+          "denominacion": "Ventilador Pinza RAM Oscilante 18 cm. 20 w",
+          "cantidad": 3
+        },
+        {
+          "referencia": "30092C",
+          "denominacion": "Grinder  Hash Silicona Hashy 55 mm. Mix Color",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    },
+    {
+      "id": "152026020920",
+      "numero": "15 2026/020920",
+      "fecha": "30/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020920",
+      "fecha_formatted": "2026-12-30",
+      "productos": [
+        {
+          "referencia": "7809",
+          "denominacion": "Gorilla Zkittlez   1 u. fem. Barney's",
+          "cantidad": 5
+        },
+        {
+          "referencia": "14027",
+          "denominacion": "Purple Punch OG   5+2 u. fem. Sweet Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "25029",
+          "denominacion": "Sour Diesel   3 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "18863",
+          "denominacion": "Forbidden Fruit Cake   1 u. fem. Advanced Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "25624",
+          "denominacion": "Gorilla Glue #4 -  2 u. fem BSF Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "14802",
+          "denominacion": "CBD Oil Plant of Life 30 % -  5 ml.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "17767",
+          "denominacion": "Incienso  Cannabis Mango 6 ud.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "15811A",
+          "denominacion": "CBD Oil Plant of Life 15% Cbd & 15% Ultra Spectrum Cbg 10 ml.",
+          "cantidad": 2
+        },
+        {
+          "referencia": "5686",
+          "denominacion": "Zombie Kush 3 u. fem. Ripper Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "9585",
+          "denominacion": "Purple Queen  3 u. fem. Royal Queen",
+          "cantidad": 1
+        },
+        {
+          "referencia": "34083C",
+          "denominacion": "Vaporizador X-vape X-max V4 Pro Black",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    },
+    {
+      "id": "152026020893",
+      "numero": "15 2026/020893",
+      "fecha": "30/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020893",
+      "fecha_formatted": "2026-12-30",
+      "productos": [
+        {
+          "referencia": "20859",
+          "denominacion": "pH Perfect Sensi Bloom   A 1 lt. Advanced Nutrients",
+          "cantidad": 6
+        },
+        {
+          "referencia": "APL",
+          "denominacion": "AMPLIACION",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    },
+    {
+      "id": "152026020892",
+      "numero": "15 2026/020892",
+      "fecha": "30/12/2026",
+      "href": "https://www.gardenseedstrading.com/documentos/pedido/152026020892",
+      "fecha_formatted": "2026-12-30",
+      "productos": [
+        {
+          "referencia": "24863",
+          "denominacion": "Blueberry Muffin 5 u. fem Humboldt Seeds Company",
+          "cantidad": 1
+        },
+        {
+          "referencia": "11459",
+          "denominacion": "Dos Si Dos 33  3 u. fem. Barney's",
+          "cantidad": 2
+        },
+        {
+          "referencia": "11550",
+          "denominacion": "Red Hot Cookies   3+1 u. fem. Sweet Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "9585",
+          "denominacion": "Purple Queen  3 u. fem. Royal Queen",
+          "cantidad": 2
+        },
+        {
+          "referencia": "5686",
+          "denominacion": "Zombie Kush 3 u. fem. Ripper Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "SC1P",
+          "denominacion": "Supercheese  1 u. fem. Positronics Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "24922",
+          "denominacion": "Jelly Donutz 3 u. fem Humboldt Seeds Company",
+          "cantidad": 1
+        },
+        {
+          "referencia": "WW3F",
+          "denominacion": "White Widow  3 u. fem. Dutch Passion",
+          "cantidad": 2
+        },
+        {
+          "referencia": "8127",
+          "denominacion": "Gelato #33 -   3 + 1 u. fem. Advanced Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "11436",
+          "denominacion": "Filtro en Linea 16 mm -6 mm. Autopot",
+          "cantidad": 3
+        },
+        {
+          "referencia": "APL",
+          "denominacion": "AMPLIACION",
+          "cantidad": 1
+        }
+      ],
+      "origen": "ayer"
+    }
+  ],
+  "stats": {
+    "total_pedidos": 4,
+    "total_productos": 31
+  }
+}
