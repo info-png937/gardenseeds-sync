@@ -4,7 +4,7 @@
     "hoy",
     "ayer"
   ],
-  "timestamp": "2026-12-31T02:57:39.690075",
+  "timestamp": "2026-12-31T18:31:56.209589",
   "pedidos": [
     {
       "id": "152026020921",
@@ -46,6 +46,66 @@
         {
           "referencia": "30092C",
           "denominacion": "Grinder  Hash Silicona Hashy 55 mm. Mix Color",
+          "cantidad": 1
+        },
+        {
+          "referencia": "7809",
+          "denominacion": "Gorilla Zkittlez   1 u. fem. Barney's",
+          "cantidad": 5
+        },
+        {
+          "referencia": "14027",
+          "denominacion": "Purple Punch OG   5+2 u. fem. Sweet Seeds",
+          "cantidad": 1
+        },
+        {
+          "referencia": "25029",
+          "denominacion": "Sour Diesel   3 u. fem. Barney's",
+          "cantidad": 1
+        },
+        {
+          "referencia": "18863",
+          "denominacion": "Forbidden Fruit Cake   1 u. fem. Advanced Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "25624",
+          "denominacion": "Gorilla Glue #4 -  2 u. fem BSF Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "14802",
+          "denominacion": "CBD Oil Plant of Life 30 % -  5 ml.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "17767",
+          "denominacion": "Incienso  Cannabis Mango 6 ud.",
+          "cantidad": 1
+        },
+        {
+          "referencia": "15811A",
+          "denominacion": "CBD Oil Plant of Life 15% Cbd & 15% Ultra Spectrum Cbg 10 ml.",
+          "cantidad": 2
+        },
+        {
+          "referencia": "5686",
+          "denominacion": "Zombie Kush 3 u. fem. Ripper Seeds",
+          "cantidad": 2
+        },
+        {
+          "referencia": "9585",
+          "denominacion": "Purple Queen  3 u. fem. Royal Queen",
+          "cantidad": 1
+        },
+        {
+          "referencia": "34083C",
+          "denominacion": "Vaporizador X-vape X-max V4 Pro Black",
+          "cantidad": 1
+        },
+        {
+          "referencia": "NCX",
+          "denominacion": "Agencia de paquetería NACEX",
           "cantidad": 1
         }
       ],
@@ -204,6 +264,6 @@
   ],
   "stats": {
     "total_pedidos": 4,
-    "total_productos": 31
+    "total_productos": 43
   }
 }
